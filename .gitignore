@@ -1,0 +1,11 @@
+# Gros fichiers de calcul SU2 exclus de GitHub
+*.vtu
+*.dat
+*.szplt
+run.log
+
+# Maillages regeneres par Gmsh, configs temporaires du script, environnements Python
+*.su2
+*.msh
+*_run.cfg
+.venv*/
